@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>NOCTURNE 3224 — Independent Dark Streetwear</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="NOCTURNE 3224 home">
+        <span class="brand-mark">NOCTURNE 3224</span>
+        <span class="brand-meta"><strong>DARK STREETWEAR</strong><small>TANGSEL, INDONESIA</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html#catalog" data-i18n="navCatalog">Catalog</a>
+        <a href="size-chart.html" data-i18n="navSize">Size chart</a>
+      </nav>
+      <div class="header-actions">
+        <div class="toggle language" aria-label="Language">
+          <button type="button" data-lang="id">ID</button><button type="button" data-lang="en">EN</button>
+        </div>
+        <div class="toggle" aria-label="Currency">
+          <button type="button" data-currency="IDR">IDR</button><button type="button" data-currency="SGD">SGD</button>
+        </div>
+        <a class="bag-button" href="checkout.html"><span data-i18n="bag">BAG</span><span class="bag-count" data-bag-count>0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="shell hero-inner">
+      <div>
+        <span class="eyebrow" data-i18n="heroEyebrow">Independent streetwear · Tangsel to Singapore</span>
+        <h1 class="display" data-i18n="heroTitle">GAYA BIASA ITU <span class="accent">TERLALU JINAK.</span></h1>
+        <p class="hero-copy" data-i18n="heroCopy">NOCTURNE 3224 adalah brand independent dark streetwear asal Tangerang Selatan yang memadukan estetika underground, biker culture, dan grafis cyclepank yang provokatif. Menghadirkan rilisan kaos berbahan Cotton Combed 24s berkualitas dengan desain berkarakter kuat, NOCTURNE 3224 dirancang untuk ekspresi bebas tanpa batas.</p>
+        <a class="button" href="#catalog" data-i18n="shopCollection">Shop the collection</a>
+      </div>
+      <div class="hero-facts">
+        <div class="fact"><small data-i18n="materialFit">Material & fit</small><strong>Cotton Combed 24s · Unisex</strong></div>
+        <div class="fact"><small data-i18n="shippingFrom">Shipping from</small><strong>Kota Tangerang Selatan</strong></div>
+        <div class="fact"><small data-i18n="international">International</small><strong>Indonesia · Singapore</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <main id="catalog" class="shell section">
+    <div class="section-heading">
+      <div><span class="eyebrow">NOCTURNE // 3224</span><h2 class="display" data-i18n="catalogTitle">Current collection</h2></div>
+      <span class="mono" data-i18n="catalogCount">10 ORIGINAL GRAPHICS</span>
+    </div>
+    <div class="catalog-tools">
+      <div class="filters" aria-label="Product filters">
+        <button class="filter-button active" type="button" data-filter="all" data-i18n="filterAll">All</button>
+        <button class="filter-button" type="button" data-filter="Biker" data-i18n="filterBiker">Biker</button>
+        <button class="filter-button" type="button" data-filter="Graphic" data-i18n="filterGraphic">Graphic</button>
+        <button class="filter-button" type="button" data-filter="Club" data-i18n="filterClub">Club</button>
+        <button class="filter-button" type="button" data-filter="sg-note" data-i18n="filterExport">Export notes</button>
+      </div>
+      <input class="search" type="search" data-search placeholder="Search designs..." aria-label="Search products">
+    </div>
+    <div class="product-grid" data-product-grid aria-live="polite"></div>
+  </main>
+
+  <footer class="footer"><div class="shell footer-inner">
+    <span>NOCTURNE 3224® · <span data-i18n="footerOrigin">Shipped from South Tangerang, Indonesia</span></span>
+    <a class="footer-admin" href="admin.html">MERCHANT ACCESS</a>
+  </div></footer>
+</body>
+</html>

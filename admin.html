@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>Merchant Admin — NOCTURNE 3224</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="admin">
+  <header class="site-header"><div class="shell header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark">NOCTURNE 3224</span><span class="brand-meta"><strong>DARK STREETWEAR</strong><small>MERCHANT DASHBOARD</small></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html#catalog" data-i18n="navCatalog">Catalog</a><a href="size-chart.html" data-i18n="navSize">Size chart</a></nav>
+    <div class="header-actions"><div class="toggle language" aria-label="Language"><button type="button" data-lang="id">ID</button><button type="button" data-lang="en">EN</button></div><div class="toggle" aria-label="Currency"><button type="button" data-currency="IDR">IDR</button><button type="button" data-currency="SGD">SGD</button></div><a class="bag-button" href="checkout.html"><span data-i18n="bag">BAG</span><span class="bag-count" data-bag-count>0</span></a></div>
+  </div></header>
+  <main class="page-main">
+    <div class="breadcrumbs"><a href="index.html">NOCTURNE 3224</a> / MERCHANT ADMIN</div>
+    <div class="section-heading"><div><span class="eyebrow">STORE OPERATIONS · TANGSEL, INDONESIA</span><h1 class="display" data-i18n="adminTitle">Merchant dashboard</h1></div></div>
+    <section class="panel" data-admin-login>
+      <h2 data-i18n="adminLoginTitle">Admin access</h2>
+      <p class="hero-copy" data-i18n="adminLoginCopy">Enter your merchant PIN to view orders stored in this browser.</p>
+      <p class="notice" data-i18n="adminSecurityNotice">A browser PIN does not secure customer data; restrict access to this device.</p>
+      <form data-admin-form>
+        <div class="field"><label for="admin-pin" data-i18n="adminPinLabel">Admin PIN</label><input id="admin-pin" class="form-control mono" type="password" maxlength="6" autocomplete="current-password" placeholder="Masukkan PIN Admin" required></div>
+        <p class="error-text hidden" data-admin-error>PIN salah! Akses ditolak.</p>
+        <button class="button" type="submit" data-i18n="adminLoginButton">Open dashboard</button>
+      </form>
+    </section>
+    <section class="hidden stack" data-admin-dashboard>
+      <div class="metric-grid">
+        <div class="metric"><small data-i18n="statPaidOrders">Paid orders</small><strong data-stat-orders>0</strong></div>
+        <div class="metric"><small data-i18n="statRevenue">Revenue (IDR)</small><strong data-stat-revenue>Rp0</strong></div>
+        <div class="metric"><small data-i18n="statRevenueSgd">Revenue (SGD)</small><strong data-stat-revenue-sgd>S$0.00</strong></div>
+        <div class="metric"><small data-i18n="statSg">Singapore export orders</small><strong data-stat-sg>0</strong></div>
+        <div class="metric"><small data-i18n="statGst">GST (IDR)</small><strong data-stat-gst>Rp0</strong></div>
+        <div class="metric"><small data-i18n="statGstSgd">GST (SGD)</small><strong data-stat-gst-sgd>S$0.00</strong></div>
+      </div>
+      <div class="panel">
+        <div class="section-heading"><div><span class="eyebrow">ORDERS · LOCAL STORAGE</span><h2 class="display" data-i18n="ordersTitle">Order management</h2></div><button class="button secondary" type="button" data-admin-logout data-i18n="adminLogout">Log out</button></div>
+        <div class="table-wrap admin-table"><table class="data-table">
+          <thead><tr><th data-i18n="thInvoice">Invoice / date</th><th data-i18n="thCustomer">Customer / destination</th><th data-i18n="thItems">Items</th><th data-i18n="thTotal">Total / payment</th><th data-i18n="thPaymentConfirmation">Payment confirmation</th><th data-i18n="trackingTitle">Tracking</th><th data-i18n="thStatus">Order status</th></tr></thead>
+          <tbody data-admin-orders></tbody>
+        </table></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="shell footer-inner"><span>NOCTURNE 3224® · <span data-i18n="footerOrigin">Shipped from South Tangerang, Indonesia</span></span><a class="footer-admin" href="index.html">BACK TO STORE</a></div></footer>
+</body>
+</html>
